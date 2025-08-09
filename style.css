@@ -1,0 +1,843 @@
+/** @format */
+
+@font-face {
+  font-family: "Raleway-Regular";
+  src: url(./fonts/Raleway-Regular.ttf);
+}
+@font-face {
+  font-family: "Raleway-Bold";
+  src: url(./fonts/Raleway-Bold.ttf);
+}
+@font-face {
+  font-family: "Economica-Bold";
+  src: url(./fonts/Economica-Bold-OTF.otf);
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: auto;
+}
+
+.atf {
+  background-image: url("img/1_hero/jpg/hero_bg.jpg");
+  height: 100vh;
+  background-position: bottom;
+  object-fit: contain;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.nav {
+  font-family: "Raleway-Regular";
+  font-size: 24px;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 120px;
+}
+
+.linkk-bar {
+  font-family: "Raleway-Regular";
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.linkk-bar a {
+  font-family: "Raleway-Regular";
+  text-decoration: none;
+  color: whitesmoke;
+}
+
+.nav-hover:hover {
+  background-color: #510d0d;
+}
+
+.header {
+  font-family: "Raleway-Regular";
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  font-size: 96px;
+  color: whitesmoke;
+  margin: 0;
+  padding-top: 92px;
+  text-align: center;
+}
+
+#span {
+  font-family: "Raleway-Regular";
+  display: flex;
+  padding: 0%;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  font-size: 24px;
+  color: whitesmoke;
+}
+
+.sakura_logo {
+  width: 64px;
+  height: 64px;
+}
+.phone_logo {
+  display: inline-block;
+  padding-top: 5px;
+  width: 24px;
+  height: 24px;
+}
+
+.order {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 120px;
+  padding-bottom: 64px;
+  margin: 0;
+  font-family: "Raleway-Bold";
+  font-size: 80px;
+  color: #9f0908;
+}
+
+.btn {
+  background-size: cover;
+  background-color: #9f0908;
+  border-radius: 10px;
+  border: 2px solid white;
+  height: 40px;
+  width: 200px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  color: whitesmoke;
+}
+
+.btn:hover {
+  background-color: rgb(65, 3, 3);
+}
+.tel {
+  font-family: "Raleway-Regular";
+  padding-top: 2px;
+  font-size: 24px;
+  color: white;
+  display: flex;
+  justify-content: center;
+}
+
+.container-card {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.img {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 128px;
+  padding-left: 40px;
+}
+
+#discription {
+  display: flex;
+  font-size: 56px;
+  justify-items: center;
+  font-family: "Economica-Bold";
+  flex-direction: column;
+  align-items: center;
+  flex-direction: column;
+  align-items: center;
+  min-width: 200px;
+  text-align: center;
+  margin: 0;
+  padding-top: 16px;
+  padding-bottom: 120px;
+}
+
+.Menu-Table {
+  background-image: url("img/3_section_our_menu/jpg/section_our_menu_bg.jpg");
+  height: 100vh;
+  background-position: bottom;
+  object-fit: contain;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.title-menu-table {
+  display: flex;
+  justify-content: center;
+  padding-top: 120px;
+  font-family: "Raleway-Bold";
+  font-size: 80px;
+  color: #9f0908;
+}
+
+.selection-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  padding: 80px 32px;
+  background-position: bottom;
+  object-fit: contain;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-image: url("img/3_section_our_menu/jpg/section_our_menu_bg.jpg");
+  align-items: center;
+  color: #9f0908;
+}
+.our-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Raleway-Bold";
+  font-size: 80px;
+  padding-top: 120px;
+  color: #9f0908;
+  margin: 0;
+}
+h2 {
+  font-size: 80px;
+  color: #9f0908;
+  font-family: "Raleway-Bold";
+  margin: 0;
+  text-align: center;
+}
+
+.first-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 352px;
+  height: 352px;
+}
+
+.section-three-first-dish {
+  display: flex;
+  justify-content: space-between;
+  gap: 80px;
+  justify-content: start;
+  align-items: center;
+}
+.price {
+  text-align: left;
+}
+th {
+  font-family: "Economica-Bold";
+  font-size: 56px;
+  color: #000000;
+  text-align: start;
+}
+td {
+  font-family: "Raleway-Bold";
+  font-size: 32px;
+  color: #675e54;
+  text-align: left;
+}
+.price {
+  text-align: right;
+  justify-content: end;
+  padding-left: 106px;
+}
+
+.sec-img {
+  display: flex;
+  justify-items: flex-end;
+  width: 352px;
+  height: 352px;
+}
+
+.section-three-sec-dish {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  gap: 100px;
+  align-items: center;
+}
+
+.sec-table {
+  padding-left: 260px;
+}
+
+.tr-dish {
+  padding-top: 16px;
+  /*width: 600px;*/
+}
+
+.third-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 352px;
+  height: 352px;
+}
+
+.section-three-third-dish {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 60px;
+  padding-right: 150px;
+
+  padding-bottom: 120px;
+}
+
+.find-us {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 120px;
+  padding-bottom: 0;
+  margin-bottom: 0;
+  padding-bottom: 8px;
+  font-family: "Raleway-Bold";
+  font-size: 80px;
+  color: #9f0908;
+}
+
+.adress {
+  display: flex;
+  justify-content: center;
+  margin-top: 0%;
+  font-family: "Raleway-Regular";
+  font-size: 24px;
+  padding-top: 8px;
+}
+#map_marker {
+  width: 24px;
+  align-items: center;
+  height: 24px;
+  justify-content: center;
+  padding-top: 2px;
+  gap: 4px;
+}
+.map {
+  display: flex;
+  justify-content: center;
+  height: 100%;
+  object-fit: fill;
+  background-size: cover;
+  padding-top: 64px;
+}
+
+footer {
+  align-items: center;
+  display: flex;
+  background-color: #202124;
+  height: 144px;
+  justify-content: space-between;
+}
+
+.logo-text {
+  display: flex;
+  justify-content: space-evenly;
+  align-content: center;
+  max-height: 44px;
+  padding-left: 120px;
+}
+.logos-footer {
+  display: flex;
+  justify-content: space-evenly;
+  padding-right: 120px;
+  gap: 15px;
+  max-height: 44px;
+}
+
+.logo-sakura-footer-img {
+  display: none;
+}
+@media (max-width: 1280px) {
+  h1 {
+    font-size: 72px;
+  }
+}
+@media(max-width:925px){
+  .section-three-third-dish{
+    padding-right: 0px;
+  }
+}
+
+@media (max-width: 850px) {
+  .sakura_logo {
+    padding-left: 24px;
+    width: 46px;
+    height: 46px;
+  }
+  .nav {
+    padding-left: 0;
+    padding-right: 20px;
+    padding-top: 20px;
+  }
+  h1 {
+    font-size: 72px;
+  }
+  #span {
+    font-size: 20px;
+  }
+  h2 {
+    font-size: 64px;
+  }
+  #responsive-dish-img {
+    width: 200px;
+    height: 200px;
+  }
+  .section-three-sec-dish {
+    display: flex;
+  }
+  .logo-sakura-footer-img {
+    display: none;
+  }
+
+  .price {
+    text-align: center;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  th {
+    font-size: 45px;
+  }
+  td {
+    font-size: 38px;
+  }
+  .tr-dish {
+    display: flex;
+    justify-content: space-between;
+  }
+}
+@media(max-width:675px){
+
+  .section-three-sec-dish{
+    gap: 50px;
+  }
+  .section-three-third-dish{
+    padding-left:0px;
+  }
+  th {
+
+    font-size: 65px;
+
+  }
+  td {
+    font-size: 50px;
+  }
+
+}
+
+@media (max-width: 768px) {
+  .sakura_logo {
+    padding-left: 12px;
+    width: 46px;
+    height: 46px;
+  }
+  .hide-mobile {
+    display: none;
+  }
+  .nav {
+    padding-top: 56px;
+    padding-right: 24px;
+    padding-left: 24px;
+    padding-bottom: 56px;
+  }
+  #h1 {
+    font-size: 72px;
+  }
+  #h2 {
+    font-size: 55px;
+    padding-top: 96px;
+    padding-bottom: 48px;
+  }
+  .btn {
+    font-size: 20px;
+  }
+  .img-responsive {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .logos-footer {
+    display: flex;
+    justify-content: space-evenly;
+    padding-right: 20px;
+    gap: 15px;
+    max-height: 44px;
+  }
+
+  .logo-text {
+    display: flex;
+    justify-content: space-evenly;
+    align-content: center;
+    max-height: 44px;
+    padding-left: 20px;
+  }
+  #discription {
+    font-size: 32px;
+  }
+
+  .table-with-img-gap {
+    display: flex;
+    justify-content: space-between;
+  }
+  .selection-menu {
+    padding: 0px;
+  }
+  .dish-table th {
+    font-size: 32px;
+  }
+  .dish-table td {
+    font-size: 20px;
+  }
+  .dish-table {
+    display: flex;
+    justify-content: space-between;
+  }
+  .sec-img {
+    padding-right: 0px;
+  }
+
+
+  .section-three-third-dish{
+    padding-right: 0px;
+  }
+  #responsive-dish-img {
+    width: 320px;
+    height: 320px;
+  }
+
+  .tr-dish {
+    padding-bottom: 8px;
+    padding-top: 0px;
+  }
+  .price {
+    padding-left: 48px;
+  }
+  .section-three-first-dish {
+    padding-top: px;
+  }
+
+  #adress-marker {
+    font-size: 20px !important;
+  }
+  .map {
+    padding-top: 48px !important;
+  }
+}
+
+@media (max-width: 680px) {
+  .sakura_logo {
+    width: 64px;
+    height: 64px;
+  }
+  .nav {
+    padding: 20px;
+  }
+  /*all titles*/
+  #h1 {
+    font-size: 64px;
+  }
+  #h2 {
+    padding-top: 0;
+    font-size: 54px;
+  }
+  .order {
+    padding-top: 72px;
+  }
+
+  /*card-responsive HOW TO Order*/
+
+  .card {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .img-responsive {
+    display: flex;
+    align-items: center;
+  }
+
+  .responsive-card {
+    display: flex;
+  }
+
+  #discription {
+    font-size: 36px;
+    justify-content: center;
+  }
+  /*table-responsive*/
+
+  .price {
+    text-align: center;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .logo-text {
+    padding-left: 20px;
+  }
+  .logos-footer {
+    padding-right: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sakura_logo {
+    padding-left: 24px;
+    width: 64px;
+    height: 64px;
+  }
+  .nav {
+    padding: 20, 20, 20px;
+  }
+  /*all titles*/
+  #h1 {
+    font-size: 64px;
+  }
+  #h2 {
+    padding-top: 0px;
+    font-size: 54px;
+  }
+  .order {
+    padding-top: 72px;
+  }
+
+  /*card-responsive HOW TO Order*/
+  .responsive-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .img-responsive {
+    display: flex;
+    align-items: center;
+  }
+
+  .responsive-card {
+    display: flex;
+  }
+  #discription {
+    font-size: 36px;
+    justify-content: center;
+  }
+  /*table-responsive*/
+  .table-column {
+    display: flex;
+    flex-direction: column;
+    font-size: 24px;
+  }
+  .logo-sakura-footer-img {
+    display: none;
+  }
+}
+
+@media(max-width: 520px) {
+  .sakura_logo {
+    padding-left: 24px;
+    width: 64px;
+    height: 64px;
+  }
+  .btn {
+    font-size: 16px;
+  }
+  .nav {
+        margin-right: 10px;
+        padding-top: 10px;
+        padding-right: 0px;
+        padding-left: 0px;
+        padding-bottom: 0px;
+    }
+
+  /*all titles*/
+  #h1 {
+    font-size: 30px;
+  }
+
+  #span {
+    font-size: 16px;
+  }
+  #h2 {
+    padding-top: 0px;
+    padding-top: 72px;
+    font-size: 30px;
+  }
+  .order {
+    padding-top: 72px;
+  }
+  .find-us {
+    font-size: 30px;
+    padding-top: 72px;
+    padding-bottom: 8px;
+  }
+  .order {
+    padding: 0px;
+  }
+
+
+  /*card-responsive HOW TO Order*/
+  .responsive-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .img-responsive {
+    width: 112px;
+    display: flex;
+    align-items: center;
+  }
+
+  .responsive-card {
+    display: flex;
+  }
+  #discription {
+    font-size: 32px;
+    justify-content: center;
+  }
+  /*table-responsive*/
+  .responsive-dish-img {
+    width: 352px;
+    height: 352px;
+    padding-bottom: 24px;
+  }
+  .table-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  th {
+    font-size: 32px;
+  }
+  td {
+    font-size: 16px;
+    padding-right: 20px;
+  }
+  /*.tr-dish{/*
+
+  }
+  /*footer*/
+  .logo-sakura-footer-img {
+    display: flex;
+    padding-left: 20px;
+    width: 40px;
+    height: 40px;
+  }
+  .hide-logo-text {
+    display: none;
+  }
+  .logo-sakura-footer {
+    display: flex;
+    justify-content: space-evenly;
+    align-content: center;
+    max-height: 44px;
+    padding-left: 20px;
+  }
+}
+
+@media (max-width: 320px) {
+  .sakura_logo {
+    padding-left: 24px;
+    width: 30px;
+    height: 30px;
+  }
+  .btn {
+    width: fit-content;
+  }
+  .nav {
+    padding: 16px, 16px, 16px;
+  }
+  /*all titles*/
+  #h1 {
+    font-size: 34px;
+  }
+  #span {
+    font-size: 12px;
+  }
+
+  .order {
+    padding: 0px;
+  }
+  #h2 {
+    font-size: 40px;
+    padding-top: 96px;
+    padding-bottom: 48px;
+  }
+
+  /*card-responsive HOW TO Order*/
+  .responsive-card {
+    display: flex;
+    flex-direction: column;
+  }
+  .order {
+    padding-top: 72px;
+  }
+
+  .card {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .img-responsive {
+    width: 112px;
+    display: flex;
+    align-items: center;
+  }
+  #responsive-dish-img {
+    padding-right: 0px;
+    display: flex;
+    height: 150px;
+    width: 150px;
+  }
+
+  .card {
+    padding-bottom: 32px;
+  }
+  #discription {
+    font-size: 16px;
+    justify-content: center;
+  }
+  #last-discription {
+    padding-bottom: 72px;
+  }
+  .our-menu {
+    padding-top: 72px;
+    padding-bottom: 40px;
+  }
+  /*table-responsive*/
+  .responsive-dish-img {
+    width: 80px;
+    height: 80px;
+    padding-bottom: 24px;
+  }
+  .table-column {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /*footer*/
+
+  #adress-marker {
+    font-size: 16px;
+  }
+  .hide-logo-text {
+    display: none;
+  }
+  .logo-sakura-footer {
+    display: flex;
+    justify-content: space-evenly;
+    align-content: center;
+    max-height: 44px;
+    padding-left: 20px;
+  }
+  .dish-table {
+    display: flex;
+  }
+}
